@@ -1,0 +1,58 @@
+{
+    "project": "FinGraph",
+    "total_transactions": 203769,
+    "directed_edges": 234355,
+    "temporal_snapshots": 49,
+    "original_features": 165,
+    "engineered_features": 20,
+    "initial_model_configurations": 24,
+    "optimization_trials": 35,
+    "labeled_test_transactions": 16670,
+    "illicit_test_transactions": 1083,
+    "ensemble": {
+        "xgboost_weight": 0.81,
+        "graphsage_weight": 0.18999999999999995,
+        "threshold": 0.7283272910118103
+    },
+    "validation_metrics": {
+        "Accuracy": 0.9883290634785084,
+        "Balanced_Accuracy": 0.9734119249384158,
+        "Precision": 0.9790940766550522,
+        "Recall": 0.9509306260575296,
+        "F1": 0.9648068669527897,
+        "ROC_AUC": 0.9979338723332303,
+        "AP": 0.9916801073696222,
+        "MCC": 0.9579598250285909,
+        "True_Negatives": 2910,
+        "False_Positives": 12,
+        "False_Negatives": 29,
+        "True_Positives": 562,
+        "Threshold": 0.7283272910118103
+    },
+    "test_metrics": {
+        "Accuracy": 0.9730653869226155,
+        "Balanced_Accuracy": 0.848983375769317,
+        "Precision": 0.8537946428571429,
+        "Recall": 0.7063711911357341,
+        "F1": 0.7731177362304194,
+        "ROC_AUC": 0.9186452995698465,
+        "AP": 0.778402865136101,
+        "MCC": 0.7627905568090739,
+        "True_Negatives": 15456,
+        "False_Positives": 131,
+        "False_Negatives": 318,
+        "True_Positives": 765,
+        "Threshold": 0.7283272910118103
+    },
+    "false_alert_reduction_pct": 44.957983193277315,
+    "investigation_budget_5pct": {
+        "Model": "Hybrid Ensemble",
+        "Budget_Pct": 5.0,
+        "Investigation_Budget": 834,
+        "Illicit_Detected": 749,
+        "False_Alerts": 85,
+        "Precision_at_K": 0.8980815347721822,
+        "Recall_at_K": 0.6915974145891043,
+        "Lift_at_K": 13.823655756834974
+    }
+}

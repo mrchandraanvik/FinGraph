@@ -1,0 +1,22 @@
+{
+    "XGBoost_Feature_Set": "C_Local_Graph",
+    "GraphSAGE_Feature_Set": "A_Local",
+    "XGBoost_Weight": 0.81,
+    "GraphSAGE_Weight": 0.18999999999999995,
+    "XGBoost_Threshold": 0.712364912033081,
+    "GraphSAGE_Threshold": 0.9353365302085876,
+    "Ensemble_Threshold": 0.7283272910118103,
+    "Training_Snapshots": [
+        1,
+        29
+    ],
+    "Validation_Snapshots": [
+        30,
+        34
+    ],
+    "Testing_Snapshots": [
+        35,
+        49
+    ],
+    "Selection_Metric": "Average Precision"
+}

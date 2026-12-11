@@ -1,0 +1,8 @@
+elliptic_txs_*.csv
+models/
+results/test_transaction_predictions.parquet
+results/explainability/gnn_*.csv
+results/explainability/local_shap_explanations.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
